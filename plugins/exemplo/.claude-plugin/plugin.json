@@ -1,0 +1,11 @@
+{
+  "name": "exemplo",
+  "description": "Plugin de demonstração da Convez: skill em PT-BR + servidor MCP embutido (Context7)",
+  "author": {
+    "name": "Convez",
+    "email": "adm.strat.ai@gmail.com"
+  },
+  "homepage": "https://convez.ai",
+  "license": "MIT",
+  "keywords": ["exemplo", "demo", "mcp", "skill", "pt-br"]
+}

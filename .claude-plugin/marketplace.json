@@ -1,0 +1,35 @@
+{
+  "name": "convez",
+  "owner": {
+    "name": "Convez",
+    "email": "adm.strat.ai@gmail.com"
+  },
+  "description": "Marketplace brasileiro de plugins para Claude Code — skills, agents, hooks e servidores MCP curados pela Convez (convez.ai)",
+  "plugins": [
+    {
+      "name": "exemplo",
+      "source": "./plugins/exemplo",
+      "displayName": "Plugin Exemplo Convez",
+      "description": "Plugin de demonstração: skill em PT-BR + servidor MCP embutido (Context7). Use como modelo para criar o seu.",
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
+      "homepage": "https://convez.ai",
+      "license": "MIT",
+      "keywords": ["exemplo", "demo", "mcp", "skill", "pt-br"],
+      "category": "demo"
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      },
+      "description": "Exemplo de plugin externo: referenciado direto do repositório GitHub do autor, sem hospedar o código aqui.",
+      "homepage": "https://github.com/obra/superpowers",
+      "keywords": ["externo", "comunidade"],
+      "category": "externo"
+    }
+  ]
+}
