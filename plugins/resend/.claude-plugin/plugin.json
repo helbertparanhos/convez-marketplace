@@ -1,0 +1,11 @@
+{
+  "name": "resend",
+  "description": "O MCP mais completo da Resend: envio de e-mails, domínios, contatos, broadcasts, templates e webhooks + camada de diagnóstico (deliverability, DNS, inspeção de e-mails)",
+  "author": {
+    "name": "Convez",
+    "email": "adm.strat.ai@gmail.com"
+  },
+  "homepage": "https://www.npmjs.com/package/resend-email-mcp",
+  "license": "MIT",
+  "keywords": ["resend", "email", "transacional", "deliverability", "mcp"]
+}

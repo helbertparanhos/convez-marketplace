@@ -39,8 +39,15 @@ npx convez install exemplo
 
 | Plugin | Descrição | Instalação |
 |--------|-----------|------------|
+| `easypanel` | Easypanel completo: deploys, serviços, logs, bancos (57 tools) | `claude plugin install easypanel@convez` |
+| `vercel-pro` | Vercel completa: deployments, domínios, DNS, logs (65+ tools) | `claude plugin install vercel-pro@convez` |
+| `resend` | Resend: e-mails, domínios, broadcasts + diagnóstico de entrega | `claude plugin install resend@convez` |
+| `postforme` | Agende e publique em 9 redes sociais (27+ tools) | `claude plugin install postforme@convez` |
+| `clickup-pro` | ClickUp completo: tasks, docs, sprints, time tracking (161 tools) | `claude plugin install clickup-pro@convez` |
 | `exemplo` | Plugin de demonstração: skill PT-BR + MCP Context7 embutido | `claude plugin install exemplo@convez` |
 | `superpowers` | Plugin externo (repo do autor), agregado pelo marketplace | `claude plugin install superpowers@convez` |
+
+> Os plugins de MCP exigem variáveis de ambiente (chaves de API) — veja o README de cada um em [`plugins/`](plugins/).
 
 A lista completa e atualizada fica em [`.claude-plugin/marketplace.json`](.claude-plugin/marketplace.json) e no site [convez.ai](https://convez.ai).
 

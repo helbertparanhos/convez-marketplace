@@ -1,0 +1,11 @@
+{
+  "name": "easypanel",
+  "description": "Controle total do Easypanel pelo Claude Code: projetos, serviços, deploys, env vars, logs, bancos, volumes, portas e compose — 57 tools + acesso tRPC raw",
+  "author": {
+    "name": "Convez",
+    "email": "adm.strat.ai@gmail.com"
+  },
+  "homepage": "https://www.npmjs.com/package/easypanel-mcp-server",
+  "license": "MIT",
+  "keywords": ["easypanel", "deploy", "devops", "docker", "mcp"]
+}

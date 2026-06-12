@@ -1,0 +1,11 @@
+{
+  "name": "vercel-pro",
+  "description": "O MCP mais completo da Vercel: 65+ tools tipadas cobrindo toda a REST API (deployments, projetos, env vars, domínios, DNS, logs, webhooks, edge config) + vercel_raw e modo readonly",
+  "author": {
+    "name": "Convez",
+    "email": "adm.strat.ai@gmail.com"
+  },
+  "homepage": "https://www.npmjs.com/package/vercel-mcp-pro",
+  "license": "MIT",
+  "keywords": ["vercel", "deploy", "devops", "dns", "mcp"]
+}

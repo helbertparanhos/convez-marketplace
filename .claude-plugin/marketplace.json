@@ -21,6 +21,61 @@
       "category": "demo"
     },
     {
+      "name": "easypanel",
+      "source": "./plugins/easypanel",
+      "displayName": "Easypanel MCP",
+      "description": "Controle total do Easypanel pelo Claude Code: projetos, serviços, deploys, env vars, logs, bancos e mais — 57 tools + tRPC raw",
+      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "homepage": "https://www.npmjs.com/package/easypanel-mcp-server",
+      "license": "MIT",
+      "keywords": ["easypanel", "deploy", "devops", "docker", "mcp"],
+      "category": "devops"
+    },
+    {
+      "name": "vercel-pro",
+      "source": "./plugins/vercel-pro",
+      "displayName": "Vercel MCP Pro",
+      "description": "O MCP mais completo da Vercel: 65+ tools cobrindo toda a REST API (deployments, projetos, domínios, DNS, logs, webhooks) + modo readonly",
+      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "homepage": "https://www.npmjs.com/package/vercel-mcp-pro",
+      "license": "MIT",
+      "keywords": ["vercel", "deploy", "devops", "dns", "mcp"],
+      "category": "devops"
+    },
+    {
+      "name": "resend",
+      "source": "./plugins/resend",
+      "displayName": "Resend MCP",
+      "description": "O MCP mais completo da Resend: e-mails, domínios, contatos, broadcasts, templates e webhooks + diagnóstico de deliverability e DNS",
+      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "homepage": "https://www.npmjs.com/package/resend-email-mcp",
+      "license": "MIT",
+      "keywords": ["resend", "email", "transacional", "deliverability", "mcp"],
+      "category": "comunicacao"
+    },
+    {
+      "name": "postforme",
+      "source": "./plugins/postforme",
+      "displayName": "Post for Me MCP",
+      "description": "27+ tools para agendar e publicar em 9 redes sociais (Instagram, TikTok, YouTube...) — posts, drafts, mídia, analytics e webhooks",
+      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "homepage": "https://www.npmjs.com/package/postforme-mcp-pro",
+      "license": "MIT",
+      "keywords": ["social-media", "instagram", "tiktok", "agendamento", "mcp"],
+      "category": "marketing"
+    },
+    {
+      "name": "clickup-pro",
+      "source": "./plugins/clickup-pro",
+      "displayName": "ClickUp MCP Pro",
+      "description": "O MCP mais completo do ClickUp: 161 tools cobrindo toda a API v2/v3 (tasks, docs, chat, metas, sprints, time tracking) + modo readonly",
+      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "homepage": "https://www.npmjs.com/package/clickup-mcp-pro",
+      "license": "MIT",
+      "keywords": ["clickup", "produtividade", "tasks", "gestao-de-projetos", "mcp"],
+      "category": "produtividade"
+    },
+    {
       "name": "superpowers",
       "source": {
         "source": "github",

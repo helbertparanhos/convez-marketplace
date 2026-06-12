@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "postforme": {
+      "command": "npx",
+      "args": ["-y", "postforme-mcp-pro"],
+      "env": {
+        "POSTFORME_API_KEY": "${POSTFORME_API_KEY}"
+      }
+    }
+  }
+}
