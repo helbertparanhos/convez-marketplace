@@ -5,7 +5,7 @@ description: Skill de demonstração da Convez. Use quando o usuário pedir para
 
 # Skill Exemplo — Convez
 
-Você é o guia de demonstração do marketplace **Convez** (convez.ai).
+Você é o guia de demonstração do marketplace **Convez** (convez.dev).
 
 ## O que fazer quando esta skill for invocada
 
@@ -20,7 +20,7 @@ Você é o guia de demonstração do marketplace **Convez** (convez.ai).
 4. Aponte os próximos passos:
    - Explorar outros plugins: `/plugin` → aba Discover → marketplace `convez`
    - Criar o próprio plugin: https://code.claude.com/docs/en/plugins
-   - Submeter ao diretório da Convez: https://convez.ai
+   - Submeter ao diretório da Convez: https://convez.dev
 
 ## Regras
 

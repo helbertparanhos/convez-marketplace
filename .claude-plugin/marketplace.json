@@ -4,7 +4,7 @@
     "name": "Convez",
     "email": "adm.strat.ai@gmail.com"
   },
-  "description": "Marketplace brasileiro de plugins para Claude Code — skills, agents, hooks e servidores MCP curados pela Convez (convez.ai)",
+  "description": "Marketplace brasileiro de plugins para Claude Code — skills, agents, hooks e servidores MCP curados pela Convez (convez.dev)",
   "plugins": [
     {
       "name": "exemplo",
@@ -15,7 +15,7 @@
         "name": "Convez",
         "email": "adm.strat.ai@gmail.com"
       },
-      "homepage": "https://convez.ai",
+      "homepage": "https://convez.dev",
       "license": "MIT",
       "keywords": ["exemplo", "demo", "mcp", "skill", "pt-br"],
       "category": "demo"
@@ -25,7 +25,10 @@
       "source": "./plugins/easypanel",
       "displayName": "Easypanel MCP",
       "description": "Controle total do Easypanel pelo Claude Code: projetos, serviços, deploys, env vars, logs, bancos e mais — 57 tools + tRPC raw",
-      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
       "homepage": "https://www.npmjs.com/package/easypanel-mcp-server",
       "license": "MIT",
       "keywords": ["easypanel", "deploy", "devops", "docker", "mcp"],
@@ -36,7 +39,10 @@
       "source": "./plugins/vercel-pro",
       "displayName": "Vercel MCP Pro",
       "description": "O MCP mais completo da Vercel: 65+ tools cobrindo toda a REST API (deployments, projetos, domínios, DNS, logs, webhooks) + modo readonly",
-      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
       "homepage": "https://www.npmjs.com/package/vercel-mcp-pro",
       "license": "MIT",
       "keywords": ["vercel", "deploy", "devops", "dns", "mcp"],
@@ -47,7 +53,10 @@
       "source": "./plugins/resend",
       "displayName": "Resend MCP",
       "description": "O MCP mais completo da Resend: e-mails, domínios, contatos, broadcasts, templates e webhooks + diagnóstico de deliverability e DNS",
-      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
       "homepage": "https://www.npmjs.com/package/resend-email-mcp",
       "license": "MIT",
       "keywords": ["resend", "email", "transacional", "deliverability", "mcp"],
@@ -58,7 +67,10 @@
       "source": "./plugins/postforme",
       "displayName": "Post for Me MCP",
       "description": "27+ tools para agendar e publicar em 9 redes sociais (Instagram, TikTok, YouTube...) — posts, drafts, mídia, analytics e webhooks",
-      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
       "homepage": "https://www.npmjs.com/package/postforme-mcp-pro",
       "license": "MIT",
       "keywords": ["social-media", "instagram", "tiktok", "agendamento", "mcp"],
@@ -69,7 +81,10 @@
       "source": "./plugins/clickup-pro",
       "displayName": "ClickUp MCP Pro",
       "description": "O MCP mais completo do ClickUp: 161 tools cobrindo toda a API v2/v3 (tasks, docs, chat, metas, sprints, time tracking) + modo readonly",
-      "author": { "name": "Convez", "email": "adm.strat.ai@gmail.com" },
+      "author": {
+        "name": "Convez",
+        "email": "adm.strat.ai@gmail.com"
+      },
       "homepage": "https://www.npmjs.com/package/clickup-mcp-pro",
       "license": "MIT",
       "keywords": ["clickup", "produtividade", "tasks", "gestao-de-projetos", "mcp"],
@@ -79,12 +94,687 @@
       "name": "superpowers",
       "source": {
         "source": "github",
-        "repo": "obra/superpowers"
+        "repo": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"
       },
       "description": "Exemplo de plugin externo: referenciado direto do repositório GitHub do autor, sem hospedar o código aqui.",
       "homepage": "https://github.com/obra/superpowers",
       "keywords": ["externo", "comunidade"],
       "category": "externo"
+    },
+    {
+      "name": "ecc",
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC",
+        "sha": "4adeee6732a12d1540f49a4d50a38ce8c97f9a53"
+      },
+      "description": "Sistema operacional nativo para workflows de agentes IA multi-plataforma",
+      "homepage": "https://convez.dev/plugins/affaan-m-ecc",
+      "repository": "https://github.com/affaan-m/ECC",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "affaan-m-ecc",
+          "nota": 100,
+          "estrelas": 311580,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman",
+        "sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
+      },
+      "description": "Comprime prosa técnica em 75%, mantém 100% de precisão",
+      "homepage": "https://convez.dev/plugins/juliusbrussee-caveman",
+      "repository": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "juliusbrussee-caveman",
+          "nota": 93,
+          "estrelas": 123226,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "vizro-e2e-flow",
+      "source": {
+        "source": "git-subdir",
+        "url": "mckinsey/vizro",
+        "path": "vizro-e2e-flow",
+        "sha": "c2f3772950498ce1ea0eb6e9dc61bc438f2d0ada"
+      },
+      "description": "Toolkit low-code para dashboards e apps de dados em Python",
+      "homepage": "https://convez.dev/plugins/mckinsey-vizro",
+      "repository": "https://github.com/mckinsey/vizro",
+      "license": "Apache-2.0",
+      "category": "dados-analytics",
+      "metadata": {
+        "convez": {
+          "slug": "mckinsey-vizro",
+          "nota": 88,
+          "estrelas": 3828,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "gsd-core",
+      "source": {
+        "source": "github",
+        "repo": "open-gsd/gsd-core",
+        "sha": "f90694908fe164b76dc0308a337e3f85aecb743e"
+      },
+      "description": "Meta-prompting spec-driven para agentes de IA com loop de 5 fases",
+      "homepage": "https://convez.dev/plugins/open-gsd-gsd-core",
+      "repository": "https://github.com/open-gsd/gsd-core",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "open-gsd-gsd-core",
+          "nota": 85,
+          "estrelas": 11889,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "harness",
+      "source": {
+        "source": "github",
+        "repo": "revfactory/harness",
+        "sha": "92d9f1b29e7af81acebf51a9fcd1832e739a1414"
+      },
+      "description": "Converta descrições de domínio em times de agentes com skills automáticas",
+      "homepage": "https://convez.dev/plugins/revfactory-harness",
+      "repository": "https://github.com/revfactory/harness",
+      "license": "Apache-2.0",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "revfactory-harness",
+          "nota": 85,
+          "estrelas": 9406,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "qmd",
+      "source": {
+        "source": "git-subdir",
+        "url": "tobi/qmd",
+        "path": "skills",
+        "sha": "8be0c42395c02ff73bce6d6c2e67d7905b0a771c"
+      },
+      "description": "Busca híbrida local em markdown com BM25, vetorial e reranking LLM",
+      "homepage": "https://convez.dev/plugins/tobi-qmd",
+      "repository": "https://github.com/tobi/qmd",
+      "license": "MIT",
+      "category": "busca-pesquisa",
+      "metadata": {
+        "convez": {
+          "slug": "tobi-qmd",
+          "nota": 84,
+          "estrelas": 31647,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "plannotator",
+      "source": {
+        "source": "git-subdir",
+        "url": "backnotprop/plannotator",
+        "path": "apps/hook",
+        "sha": "ae5c329a9d7c7c548925e633c20ce00093e4fac4"
+      },
+      "description": "Revise planos, código e diffs de agentes IA com anotações visuais colaborativas",
+      "homepage": "https://convez.dev/plugins/backnotprop-plannotator",
+      "repository": "https://github.com/backnotprop/plannotator",
+      "license": "Apache-2.0",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "backnotprop-plannotator",
+          "nota": 82,
+          "estrelas": 15359,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "arcadedb",
+      "source": {
+        "source": "git-subdir",
+        "url": "ArcadeData/arcadedb",
+        "path": "claude-plugin",
+        "sha": "346d31b00f0dda9e46bf3995ca9d0d944d6e39cc"
+      },
+      "description": "DBMS multi-modelo com SQL, Cypher, Gremlin e vector embeddings",
+      "homepage": "https://convez.dev/plugins/arcadedata-arcadedb",
+      "repository": "https://github.com/ArcadeData/arcadedb",
+      "license": "Apache-2.0",
+      "category": "dados-analytics",
+      "metadata": {
+        "convez": {
+          "slug": "arcadedata-arcadedb",
+          "nota": 81,
+          "estrelas": 1265,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "dbhub",
+      "source": {
+        "source": "git-subdir",
+        "url": "bytebase/dbhub",
+        "path": "plugin",
+        "sha": "5128cf871c19b105edfea51b4814f47dce188cce"
+      },
+      "description": "Gateway MCP leve para consultas seguras em múltiplos bancos de dados",
+      "homepage": "https://convez.dev/plugins/bytebase-dbhub",
+      "repository": "https://github.com/bytebase/dbhub",
+      "license": "MIT",
+      "category": "integracao-api",
+      "metadata": {
+        "convez": {
+          "slug": "bytebase-dbhub",
+          "nota": 78,
+          "estrelas": 4004,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "gograph",
+      "source": {
+        "source": "github",
+        "repo": "ozgurcd/gograph",
+        "sha": "32bc26660ea3d95623af2d350bee43abb491ad52"
+      },
+      "description": "Grafo de chamadas Go para agentes IA — análise local, zero tokens em grep",
+      "homepage": "https://convez.dev/plugins/ozgurcd-gograph",
+      "repository": "https://github.com/ozgurcd/gograph",
+      "license": "MIT",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "ozgurcd-gograph",
+          "nota": 78,
+          "estrelas": 233,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "evalview",
+      "source": {
+        "source": "github",
+        "repo": "hidai25/eval-view",
+        "sha": "ed2d312d812f4fd82bb7881b29432f752b02823e"
+      },
+      "description": "Testes de regressão para agentes IA — detecte mudanças silenciosas antes dos usuários",
+      "homepage": "https://convez.dev/plugins/hidai25-eval-view",
+      "repository": "https://github.com/hidai25/eval-view",
+      "license": "Apache-2.0",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "hidai25-eval-view",
+          "nota": 76,
+          "estrelas": 142,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "gosqlx",
+      "source": {
+        "source": "git-subdir",
+        "url": "ajitpratap0/GoSQLX",
+        "path": "plugins/gosqlx",
+        "sha": "12cd4b9d693a733f2c4554cf1f1ded5a22f83f36"
+      },
+      "description": "Parser SQL ultra-rápido para Go: 1.38M ops/sec, zero-copy, 8 dialetos",
+      "homepage": "https://convez.dev/plugins/ajitpratap0-gosqlx",
+      "repository": "https://github.com/ajitpratap0/GoSQLX",
+      "license": "Apache-2.0",
+      "category": "dados-analytics",
+      "metadata": {
+        "convez": {
+          "slug": "ajitpratap0-gosqlx",
+          "nota": 75,
+          "estrelas": 127,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "network-ai",
+      "source": {
+        "source": "git-subdir",
+        "url": "Jovancoding/Network-AI",
+        "path": "plugins/network-ai",
+        "sha": "9013c64e40d327bb1e182f2d14e92fcbdd2833cb"
+      },
+      "description": "Orquestrador multi-agente com guardrails, estado compartilhado e 29 adapters",
+      "homepage": "https://convez.dev/plugins/jovancoding-network-ai",
+      "repository": "https://github.com/Jovancoding/Network-AI",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "jovancoding-network-ai",
+          "nota": 74,
+          "estrelas": 91,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "aimock",
+      "source": {
+        "source": "github",
+        "repo": "CopilotKit/aimock",
+        "sha": "6d9f87e1ab5529b28e32f837e60e381533887cc2"
+      },
+      "description": "Mock de todas as APIs de IA em um servidor local para testes",
+      "homepage": "https://convez.dev/plugins/copilotkit-aimock",
+      "repository": "https://github.com/CopilotKit/aimock",
+      "license": "MIT",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "copilotkit-aimock",
+          "nota": 72,
+          "estrelas": 1035,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "martinloop",
+      "source": {
+        "source": "git-subdir",
+        "url": "Keesan12/martin-loop",
+        "path": "plugins/martinloop",
+        "sha": "ddbac03d1ab9c54eaf30432c1bf5cb863cbe4423"
+      },
+      "description": "Controle e segurança para agentes de IA coding com orçamento, verificação e auditoria",
+      "homepage": "https://convez.dev/plugins/keesan12-martin-loop",
+      "repository": "https://github.com/Keesan12/martin-loop",
+      "license": "Apache-2.0",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "keesan12-martin-loop",
+          "nota": 72,
+          "estrelas": 262,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "adeu-redlining",
+      "source": {
+        "source": "github",
+        "repo": "dealfluence/adeu",
+        "sha": "479b3c2581f98cbb371f7cba42d790b9a9e2f9f4"
+      },
+      "description": "Tradutor bidirecional docx ↔ LLM com track changes automáticas",
+      "homepage": "https://convez.dev/plugins/dealfluence-adeu",
+      "repository": "https://github.com/dealfluence/adeu",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "dealfluence-adeu",
+          "nota": 71,
+          "estrelas": 175,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "libretto",
+      "source": {
+        "source": "github",
+        "repo": "cashew-labs/libretto",
+        "sha": "b51b733914db6a99b42b6e24ff836adf2f8ea07b"
+      },
+      "description": "Toolkit de automação browser com CLI token-eficiente para agentes de IA",
+      "homepage": "https://convez.dev/plugins/saffron-health-libretto",
+      "repository": "https://github.com/cashew-labs/libretto",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "saffron-health-libretto",
+          "nota": 70,
+          "estrelas": 912,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "bagel",
+      "source": {
+        "source": "git-subdir",
+        "url": "Extelligence-ai/bagel",
+        "path": "plugin",
+        "sha": "a4c4520c0915792bf64f09a3d5fe6f4b398bef0f"
+      },
+      "description": "Converse com seus sensores e logs robóticos em linguagem natural",
+      "homepage": "https://convez.dev/plugins/extelligence-ai-bagel",
+      "repository": "https://github.com/Extelligence-ai/bagel",
+      "license": "Apache-2.0",
+      "category": "dados-analytics",
+      "metadata": {
+        "convez": {
+          "slug": "extelligence-ai-bagel",
+          "nota": 69,
+          "estrelas": 407,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "forge",
+      "source": {
+        "source": "github",
+        "repo": "TT-Wang/forge",
+        "sha": "4ad95f6e8d67ef8f9544f3d8d6c3465a79f592a4"
+      },
+      "description": "Plan-execute-validate loop com paralelismo e retry inteligente",
+      "homepage": "https://convez.dev/plugins/tt-wang-forge",
+      "repository": "https://github.com/TT-Wang/forge",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "tt-wang-forge",
+          "nota": 69,
+          "estrelas": 35,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "context-optimizer",
+      "source": {
+        "source": "github",
+        "repo": "egorfedorov/claude-context-optimizer",
+        "sha": "60517641f52e6a2c1f06a3c06035bb4f75c21288"
+      },
+      "description": "Rastreie tokens e economize em chamadas API do Claude",
+      "homepage": "https://convez.dev/plugins/egorfedorov-claude-context-optimizer",
+      "repository": "https://github.com/egorfedorov/claude-context-optimizer",
+      "license": "MIT",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "egorfedorov-claude-context-optimizer",
+          "nota": 68,
+          "estrelas": 135,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "vmware-aiops",
+      "source": {
+        "source": "github",
+        "repo": "vmware-skills/VMware-AIops",
+        "sha": "baf9a9762f1e421c11385ed060b75ac849cf464d"
+      },
+      "description": "Automação inteligente de VMs e infraestrutura VMware com IA",
+      "homepage": "https://convez.dev/plugins/zw008-vmware-aiops",
+      "repository": "https://github.com/vmware-skills/VMware-AIops",
+      "license": "MIT",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "zw008-vmware-aiops",
+          "nota": 68,
+          "estrelas": 88,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "memi",
+      "source": {
+        "source": "git-subdir",
+        "url": "memi-design/memi",
+        "path": "plugins/memi-claude",
+        "sha": "0317aca532012c127518dc567c5a787fda298d85"
+      },
+      "description": "Design-system memory para coding agents não quebrarem seu design",
+      "homepage": "https://convez.dev/plugins/sarveshsea-m-moire",
+      "repository": "https://github.com/memi-design/memi",
+      "license": "MIT",
+      "category": "design-ui",
+      "metadata": {
+        "convez": {
+          "slug": "sarveshsea-m-moire",
+          "nota": 68,
+          "estrelas": 51,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "consensus",
+      "source": {
+        "source": "git-subdir",
+        "url": "AltimateAI/claude-consensus",
+        "path": "plugins/consensus",
+        "sha": "de646e432bf6b45fabeb8c6a588674d64d1fecc9"
+      },
+      "description": "Revisão multi-modelo com síntese consensual para código e planos",
+      "homepage": "https://convez.dev/plugins/altimateai-claude-consensus",
+      "repository": "https://github.com/AltimateAI/claude-consensus",
+      "license": "MIT",
+      "category": "produtividade",
+      "metadata": {
+        "convez": {
+          "slug": "altimateai-claude-consensus",
+          "nota": 68,
+          "estrelas": 35,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "oss-autopilot",
+      "source": {
+        "source": "github",
+        "repo": "costajohnt/oss-autopilot",
+        "sha": "3eb9cc09ba54fd60bfb7f7689c9077c28d9e47a4"
+      },
+      "description": "Autopilot alimentado por IA para gerenciar PRs e contribuições OSS",
+      "homepage": "https://convez.dev/plugins/costajohnt-oss-autopilot",
+      "repository": "https://github.com/costajohnt/oss-autopilot",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "costajohnt-oss-autopilot",
+          "nota": 67,
+          "estrelas": 30,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "bloom",
+      "source": {
+        "source": "github",
+        "repo": "Li-Evan/BloomTutor",
+        "sha": "1c4be1491b54c17f705706b54a09848f545c7878"
+      },
+      "description": "Tutoria 1-on-1 de IA que se adapta ao seu jeito de aprender",
+      "homepage": "https://convez.dev/plugins/li-evan-bloom",
+      "repository": "https://github.com/Li-Evan/BloomTutor",
+      "license": "MIT",
+      "category": "produtividade",
+      "metadata": {
+        "convez": {
+          "slug": "li-evan-bloom",
+          "nota": 66,
+          "estrelas": 336,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "draft",
+      "source": {
+        "source": "github",
+        "repo": "drafthq/draft",
+        "sha": "9004d20c9f6480709eab590f3f35f0f5c77da5b4"
+      },
+      "description": "Spec e plano antes de codar: fluxos estruturados de desenvolvimento guiado por contexto, para features e correções",
+      "homepage": "https://convez.dev/plugins/drafthq-draft",
+      "repository": "https://github.com/drafthq/draft",
+      "license": "MIT",
+      "category": "produtividade",
+      "metadata": {
+        "convez": {
+          "slug": "drafthq-draft",
+          "nota": 65,
+          "estrelas": 40,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "outlook-assistant",
+      "source": {
+        "source": "git-subdir",
+        "url": "littlebearapps/outlook-assistant",
+        "path": "plugins/outlook-assistant",
+        "sha": "a62263281a32c1cf1834011c94497c21fafdea80"
+      },
+      "description": "Gerenciador de Outlook inteligente via IA — emails, calendário e contatos",
+      "homepage": "https://convez.dev/plugins/littlebearapps-outlook-assistant",
+      "repository": "https://github.com/littlebearapps/outlook-assistant",
+      "license": "MIT",
+      "category": "integracao-api",
+      "metadata": {
+        "convez": {
+          "slug": "littlebearapps-outlook-assistant",
+          "nota": 63,
+          "estrelas": 42,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "mk-qa-master",
+      "source": {
+        "source": "github",
+        "repo": "kao273183/mk-qa-master",
+        "sha": "b8e881edfd1aedec25a2c237ec01a99e64a6fd4f"
+      },
+      "description": "MCP server para automação e análise de testes cross-framework (web, mobile, API)",
+      "homepage": "https://convez.dev/plugins/kao273183-mk-qa-master",
+      "repository": "https://github.com/kao273183/mk-qa-master",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "kao273183-mk-qa-master",
+          "nota": 63,
+          "estrelas": 38,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "mycelium",
+      "source": {
+        "source": "git-subdir",
+        "url": "haabe/mycelium",
+        "path": "plugins/mycelium",
+        "sha": "1ca5376335c3ea87b152023b8c6ed35d3f6db447"
+      },
+      "description": "Agente pensa antes de codificar: questiona risco, audiência e premissas",
+      "homepage": "https://convez.dev/plugins/haabe-mycelium",
+      "repository": "https://github.com/haabe/mycelium",
+      "license": "MIT",
+      "category": "automacao",
+      "metadata": {
+        "convez": {
+          "slug": "haabe-mycelium",
+          "nota": 61,
+          "estrelas": 55,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
+    },
+    {
+      "name": "defang",
+      "source": {
+        "source": "git-subdir",
+        "url": "DefangLabs/defang",
+        "path": "claude-plugin",
+        "sha": "3efcfba94732442f9a20c23c4d39c440cec7ec1e"
+      },
+      "description": "Deploy Docker Compose para AWS/GCP com um comando",
+      "homepage": "https://convez.dev/plugins/defanglabs-defang",
+      "repository": "https://github.com/DefangLabs/defang",
+      "license": "MIT",
+      "category": "devops-infra",
+      "metadata": {
+        "convez": {
+          "slug": "defanglabs-defang",
+          "nota": 60,
+          "estrelas": 168,
+          "avaliado_em": "2026-11-27",
+          "leva": "2026-11-27"
+        }
+      }
     }
   ]
 }

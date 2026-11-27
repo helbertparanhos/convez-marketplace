@@ -1,6 +1,6 @@
 # Plugin Exemplo — Convez
 
-Plugin de demonstração do marketplace [Convez](https://convez.ai). Serve de **modelo** para você criar o seu próprio plugin de Claude Code.
+Plugin de demonstração do marketplace [Convez](https://convez.dev). Serve de **modelo** para você criar o seu próprio plugin de Claude Code.
 
 ## O que ele inclui
 
